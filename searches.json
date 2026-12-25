@@ -4,6 +4,11 @@
       "name": "Makita DDF484",
       "url": "https://www.avito.ru/ekaterinburg/remont_i_stroitelstvo?context=H4sIAAAAAAAA_wE8AMP_YToyOntzOjg6ImZyb21QYWdlIjtzOjY6ImlubGluZSI7czoxNDoiaGFzRXh0cmFQYXJhbXMiO2I6MTt9bRCyeTwAAAA&f=ASgCAgECAUXGmgwVeyJmcm9tIjowLCJ0byI6MTUwMDB9&moreExpensive=0&presentationType=serp&q=Makita%20DDF484&radius=0&s=104",
       "max_price": 15000
+    },
+    {
+      "name": "Bosch GBH 2-26",
+      "url": "https://www.avito.ru/ekaterinburg/remont_i_stroitelstvo?context=H4sIAAAAAAAA_wF8AIP_YTozOntzOjk6ImZyb21fcGFnZSI7czo3OiJmaWx0ZXJzIjtzOjU6Inhfc2d0IjtzOjQwOiI4ZGZlMDU3ZTI4Y2YzMWFkYjU4MTA3MjIxZjAxYjQ2MWJhOGIzOWVmIjtzOjEwOiJ4X3NndF9mcm9tIjtzOjM6InNxcCI7favwgHJ8AAAA&presentationType=serp&q=Bosch%20GBH%202-26&radius=0",
+      "max_price": 12000
     }
   ],
   "settings": {
@@ -20,9 +25,10 @@
       "неисправен",
       "обмен",
       "восстановленный",
-      "магазин"
+      "магазин",
+      "салон"
     ],
-    "analyze": true,
+    "analyze": false,
     "drops": true,
     "today_only": true,
     "tz": 5.0
