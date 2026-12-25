@@ -16,14 +16,14 @@
       "max_price": 20000
     },
     {
-      "name": "бампер передний Solaris",
-      "url": "https://www.avito.ru/ekaterinburg/zapchasti_i_aksessuary/zapchasti/dlya_avtomobiley/kuzov-ASgBAgICA0QKJKwJ~GPiDMy1AQ/category-bamper-peredniy-solaris?context=H4sIAAAAAAAA_wF8AIP_YTozOntzOjk6ImZyb21fcGFnZSI7czo3OiJmaWx0ZXJzIjtzOjU6Inhfc2d0IjtzOjQwOiI0MTE1NTEzNTc3MzU5NjdiZmEyODZmMTQ3MDQ4MDkwZTg5N2NlYTMyIjtzOjEwOiJ4X3NndF9mcm9tIjtzOjM6InNxcCI7ferGH2p8AAAA&f=ASgBAgECA0QKJKwJ~GPiDMy1AQFFxpoMFHsiZnJvbSI6MCwidG8iOjgwMDB9&moreExpensive=0&presentationType=serp&radius=0",
+      "name": "фары Solaris 1 рестайлинг",
+      "url": "https://www.avito.ru/ekaterinburg/zapchasti_i_aksessuary/category-fary-solaris-1-restayling?context=H4sIAAAAAAAA_wF8AIP_YTozOntzOjk6ImZyb21fcGFnZSI7czo3OiJmaWx0ZXJzIjtzOjU6Inhfc2d0IjtzOjQwOiI5M2ZlZThhMjAzOWNiMjUyMTBjYTU2MGZhMTE3ZDQ0YjY4OTU5MWRjIjtzOjEwOiJ4X3NndF9mcm9tIjtzOjM6InNxcCI7farxoEZ8AAAA&f=ASgCAgECAUXGmgwUeyJmcm9tIjowLCJ0byI6ODAwMH0&moreExpensive=0&presentationType=serp&radius=0",
       "max_price": 8000
     },
     {
-      "name": "фары комплект",
-      "url": "https://www.avito.ru/ekaterinburg/zapchasti_i_aksessuary/zapchasti/dlya_avtomobiley/avtosvet/s_garantiey-ASgBAgICBEQKJKwJ~GPiDMS1AYaIFQI?context=H4sIAAAAAAAA_wEkANv_YToxOntzOjk6ImZyb21fcGFnZSI7czo3OiJmaWx0ZXJzIjt9IAwFQCQAAAA&f=ASgBAgECBEQKJKwJ~GPiDMS1AYaIFQIBRcaaDBV7ImZyb20iOjAsInRvIjoxMDAwMH0&moreExpensive=0&presentationType=serp&q=фары%20комплект&radius=0",
-      "max_price": 10000
+      "name": "бампер Solaris 1",
+      "url": "https://www.avito.ru/ekaterinburg/zapchasti_i_aksessuary?context=H4sIAAAAAAAA_wF8AIP_YTozOntzOjk6ImZyb21fcGFnZSI7czo3OiJmaWx0ZXJzIjtzOjU6Inhfc2d0IjtzOjQwOiIzNDY2ZmNjNjJkM2Q4YzJiNWI4YTcwMmNlMzNlYjc3NTgzNzlkNmRiIjtzOjEwOiJ4X3NndF9mcm9tIjtzOjM6InNxcCI7fQhb-Th8AAAA&f=ASgCAgECAUXGmgwUeyJmcm9tIjowLCJ0byI6ODAwMH0&moreExpensive=0&presentationType=serp&q=бампер%20Solaris%201&radius=0",
+      "max_price": 8000
     }
   ],
   "settings": {
@@ -41,7 +41,8 @@
       "обмен",
       "восстановленный",
       "магазин",
-      "салон"
+      "салон",
+      "битый"
     ],
     "analyze": false,
     "drops": true,
