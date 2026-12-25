@@ -1,6 +1,28 @@
 {
-  "searches": [],
+  "searches": [
+    {
+      "name": "Makita DDF484",
+      "url": "https://www.avito.ru/ekaterinburg/remont_i_stroitelstvo?context=H4sIAAAAAAAA_wE8AMP_YToyOntzOjg6ImZyb21QYWdlIjtzOjY6ImlubGluZSI7czoxNDoiaGFzRXh0cmFQYXJhbXMiO2I6MTt9bRCyeTwAAAA&f=ASgCAgECAUXGmgwVeyJmcm9tIjowLCJ0byI6MTUwMDB9&moreExpensive=0&presentationType=serp&q=Makita%20DDF484&radius=0&s=104",
+      "max_price": 15000
+    }
+  ],
   "settings": {
-    "interval": 3600
+    "interval": 3600,
+    "bans": [
+      "реплика\n/ban копия\n/ban аналог\n/ban под оригинал\n/ban китай\n/ban сломан\n/ban неисправен\n/ban обмен",
+      "реплика",
+      "какие товары?",
+      "копия",
+      "аналог",
+      "под оригинал",
+      "китай",
+      "сломан",
+      "неисправен",
+      "обмен"
+    ],
+    "analyze": true,
+    "drops": true,
+    "today_only": true,
+    "tz": 5.0
   }
 }
