@@ -2,23 +2,47 @@
   "seen": {
     "https://www.avito.ru/ekaterinburg/remont_i_stroitelstvo?context=H4sIAAAAAAAA_wE8AMP_YToyOntzOjg6ImZyb21QYWdlIjtzOjY6ImlubGluZSI7czoxNDoiaGFzRXh0cmFQYXJhbXMiO2I6MTt9bRCyeTwAAAA&f=ASgCAgECAUXGmgwVeyJmcm9tIjowLCJ0byI6MTUwMDB9&moreExpensive=0&presentationType=serp&q=Makita%20DDF484&radius=0&s=104": {
       "8008284631": 10990
+    },
+    "https://www.avito.ru/ekaterinburg/remont_i_stroitelstvo?context=H4sIAAAAAAAA_wF8AIP_YTozOntzOjk6ImZyb21fcGFnZSI7czo3OiJmaWx0ZXJzIjtzOjU6Inhfc2d0IjtzOjQwOiI4ZGZlMDU3ZTI4Y2YzMWFkYjU4MTA3MjIxZjAxYjQ2MWJhOGIzOWVmIjtzOjEwOiJ4X3NndF9mcm9tIjtzOjM6InNxcCI7favwgHJ8AAAA&presentationType=serp&q=Bosch%20GBH%202-26&radius=0": {
+      "8173609561": 4200,
+      "7439860688": 3990,
+      "4618149127": 3990,
+      "8497870420": 21000,
+      "8488326447": 14000,
+      "3606592743": 590,
+      "8589640791": 915,
+      "8653162165": 5000,
+      "8432634254": 11000,
+      "7404658329": 138
+    },
+    "https://www.avito.ru/ekaterinburg/remont_i_stroitelstvo/category-dewalt-20v?context=H4sIAAAAAAAA_wF8AIP_YTozOntzOjk6ImZyb21fcGFnZSI7czo3OiJmaWx0ZXJzIjtzOjU6Inhfc2d0IjtzOjQwOiJiMDU5NmM0ZTFlNzg3NDFhNzZlNTE0ZjAxMjdmYTAwMDFkZmZjY2U2IjtzOjEwOiJ4X3NndF9mcm9tIjtzOjM6InNxcCI7fT7cBq18AAAA&f=ASgCAgECAUXGmgwVeyJmcm9tIjowLCJ0byI6MjAwMDB9&moreExpensive=0&presentationType=serp&radius=0": {
+      "4705764780": 5000,
+      "8554215749": 17000,
+      "8547215715": 4900,
+      "7729788745": 16450,
+      "8001283447": 4000,
+      "8642542215": 12990,
+      "8528886102": 11990,
+      "8433396736": 10000,
+      "2257878712": 16450,
+      "8565028038": 11490
     }
   },
   "queue": [],
   "stats": {
-    "since": 1798287639.1172323,
-    "checked": 2,
+    "since": 1798308046.6532593,
+    "checked": 3,
     "new": 0,
     "sent": 0,
     "deals": 0,
-    "blocked": 23,
+    "blocked": 2,
     "errors": 0,
-    "switches": 2
+    "switches": 1
   },
   "last_report_date": "2026-12-26",
   "fp": "safari",
   "fails": 0,
   "warned": false,
   "cooldown_until": 0,
-  "last_ok": 1798302553.053206
+  "last_ok": 1798308047.0405855
 }
