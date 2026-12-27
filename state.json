@@ -23,14 +23,14 @@
     "new": 0,
     "sent": 0,
     "deals": 0,
-    "blocked": 8,
+    "blocked": 13,
     "errors": 0,
     "switches": 1
   },
   "last_report_date": "2026-12-27",
   "fp": "safari",
-  "fails": 0,
-  "cooldown_until": 0,
+  "fails": 1,
+  "cooldown_until": 1798377281.8337293,
   "warned": false,
   "last_ok": 1798372764.816207
 }
