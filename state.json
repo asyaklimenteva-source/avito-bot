@@ -1,36 +1,17 @@
 {
-  "seen": {
-    "https://www.avito.ru/ekaterinburg/remont_i_stroitelstvo?context=H4sIAAAAAAAA_wE8AMP_YToyOntzOjg6ImZyb21QYWdlIjtzOjY6ImlubGluZSI7czoxNDoiaGFzRXh0cmFQYXJhbXMiO2I6MTt9bRCyeTwAAAA&f=ASgCAgECAUXGmgwVeyJmcm9tIjowLCJ0byI6MTUwMDB9&moreExpensive=0&presentationType=serp&q=Makita%20DDF484&radius=0&s=104": {
-      "8008284631": 10990
-    },
-    "https://www.avito.ru/ekaterinburg/remont_i_stroitelstvo?context=H4sIAAAAAAAA_wF8AIP_YTozOntzOjk6ImZyb21fcGFnZSI7czo3OiJmaWx0ZXJzIjtzOjU6Inhfc2d0IjtzOjQwOiI4ZGZlMDU3ZTI4Y2YzMWFkYjU4MTA3MjIxZjAxYjQ2MWJhOGIzOWVmIjtzOjEwOiJ4X3NndF9mcm9tIjtzOjM6InNxcCI7favwgHJ8AAAA&presentationType=serp&q=Bosch%20GBH%202-26&radius=0": {
-      "4227909408": 3500,
-      "8173609561": 4200,
-      "8497870420": 17850,
-      "7439860688": 3990,
-      "4618149127": 3990,
-      "8589640791": 915,
-      "3606592743": 590,
-      "7404658329": 138,
-      "8488326447": 14000,
-      "7604050683": 16500
-    }
-  },
+  "seen": {},
   "queue": [],
   "stats": {
-    "since": 1798369462.647221,
-    "checked": 2,
+    "since": 1798389926.56125,
+    "checked": 0,
     "new": 0,
     "sent": 0,
     "deals": 0,
-    "blocked": 23,
-    "errors": 0,
-    "switches": 1
+    "blocked": 5,
+    "errors": 0
   },
   "last_report_date": "2026-12-27",
-  "fp": "safari",
-  "fails": 3,
-  "cooldown_until": 1798387135.6755657,
-  "warned": true,
-  "last_ok": 1798372764.816207
+  "fp": "firefox",
+  "fails": 1,
+  "cooldown_until": 1798390826.8052728
 }
