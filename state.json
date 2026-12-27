@@ -7,17 +7,17 @@
   "queue": [],
   "stats": {
     "since": 1798348904.5159853,
-    "checked": 1,
+    "checked": 3,
     "new": 0,
     "sent": 0,
     "deals": 0,
-    "blocked": 4,
+    "blocked": 17,
     "errors": 0
   },
   "last_report_date": "2026-12-27",
   "fp": "firefox",
-  "fails": 0,
+  "fails": 1,
   "warned": false,
-  "cooldown_until": 0,
-  "last_ok": 1798348904.8820808
+  "cooldown_until": 1798360782.5741696,
+  "last_ok": 1798356636.9715512
 }
