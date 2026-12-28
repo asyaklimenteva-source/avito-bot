@@ -2,17 +2,16 @@
   "seen": {},
   "queue": [],
   "stats": {
-    "since": 1798430664.5232317,
+    "since": 1798451214.1126077,
     "checked": 0,
     "new": 0,
     "sent": 0,
     "deals": 0,
-    "blocked": 10,
+    "blocked": 5,
     "errors": 0
   },
   "last_report_date": "2026-12-28",
   "fp": "firefox",
-  "fails": 8,
-  "cooldown_until": 1798448004.2196033,
-  "warned": true
+  "fails": 1,
+  "cooldown_until": 1798452114.4751608
 }
