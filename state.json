@@ -7,12 +7,12 @@
     "new": 0,
     "sent": 0,
     "deals": 0,
-    "blocked": 25,
+    "blocked": 30,
     "errors": 0
   },
   "last_report_date": "2026-12-27",
   "fp": "firefox",
-  "fails": 5,
-  "cooldown_until": 1798417671.6671536,
+  "fails": 6,
+  "cooldown_until": 1798428277.3320935,
   "warned": true
 }
