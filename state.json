@@ -6,19 +6,19 @@
   },
   "queue": [],
   "stats": {
-    "since": 1798491755.7385545,
-    "checked": 2,
+    "since": 1798512274.236221,
+    "checked": 1,
     "new": 0,
     "sent": 0,
     "deals": 0,
-    "blocked": 23,
+    "blocked": 4,
     "errors": 0,
     "switches": 1
   },
   "last_report_date": "2026-12-29",
-  "fp": "edge",
-  "fails": 1,
+  "fp": "safari",
+  "fails": 0,
   "warned": false,
-  "cooldown_until": 1798506550.728521,
-  "last_ok": 1798501963.869523
+  "cooldown_until": 0,
+  "last_ok": 1798512274.682612
 }
