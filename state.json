@@ -1,24 +1,17 @@
 {
-  "seen": {
-    "https://www.avito.ru/ekaterinburg/remont_i_stroitelstvo?context=H4sIAAAAAAAA_wE8AMP_YToyOntzOjg6ImZyb21QYWdlIjtzOjY6ImlubGluZSI7czoxNDoiaGFzRXh0cmFQYXJhbXMiO2I6MTt9bRCyeTwAAAA&f=ASgCAgECAUXGmgwVeyJmcm9tIjowLCJ0byI6MTUwMDB9&moreExpensive=0&presentationType=serp&q=Makita%20DDF484&radius=0&s=104": {
-      "8008284631": 10990
-    }
-  },
+  "seen": {},
   "queue": [],
   "stats": {
-    "since": 1798594603.2549126,
-    "checked": 2,
+    "since": 1798614750.150299,
+    "checked": 0,
     "new": 0,
     "sent": 0,
     "deals": 0,
-    "blocked": 23,
+    "blocked": 5,
     "errors": 0
   },
   "last_report_date": "2026-12-30",
   "fp": "firefox",
-  "fails": 3,
-  "warned": true,
-  "cooldown_until": 1798611169.9489577,
-  "last_ok": 1798597834.9769561,
-  "offset": 655578623
+  "fails": 1,
+  "cooldown_until": 1798615653.4555132
 }
