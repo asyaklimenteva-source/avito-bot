@@ -1,51 +1,17 @@
 {
-  "seen": {
-    "https://www.avito.ru/ekaterinburg/remont_i_stroitelstvo?context=H4sIAAAAAAAA_wE8AMP_YToyOntzOjg6ImZyb21QYWdlIjtzOjY6ImlubGluZSI7czoxNDoiaGFzRXh0cmFQYXJhbXMiO2I6MTt9bRCyeTwAAAA&f=ASgCAgECAUXGmgwVeyJmcm9tIjowLCJ0byI6MTUwMDB9&moreExpensive=0&presentationType=serp&q=Makita%20DDF484&radius=0&s=104": {
-      "8008284631": 10990
-    },
-    "https://www.avito.ru/ekaterinburg/remont_i_stroitelstvo?context=H4sIAAAAAAAA_wF8AIP_YTozOntzOjk6ImZyb21fcGFnZSI7czo3OiJmaWx0ZXJzIjtzOjU6Inhfc2d0IjtzOjQwOiI4ZGZlMDU3ZTI4Y2YzMWFkYjU4MTA3MjIxZjAxYjQ2MWJhOGIzOWVmIjtzOjEwOiJ4X3NndF9mcm9tIjtzOjM6InNxcCI7favwgHJ8AAAA&presentationType=serp&q=Bosch%20GBH%202-26&radius=0": {
-      "8173609561": 4200,
-      "7439860688": 3990,
-      "8618797313": 21000,
-      "4618149127": 3990,
-      "7604050683": 16500,
-      "3606592743": 590,
-      "8568525506": 4000,
-      "8653162165": 4500,
-      "2070386114": 459,
-      "8102798689": 4290,
-      "8432634254": 11000
-    }
-  },
+  "seen": {},
   "queue": [],
   "stats": {
-    "since": 1798757914.4978466,
-    "checked": 4,
-    "new": 1,
-    "sent": 1,
+    "since": 1798778371.5934215,
+    "checked": 0,
+    "new": 0,
+    "sent": 0,
     "deals": 0,
-    "blocked": 21,
-    "errors": 0,
-    "switches": 2
+    "blocked": 5,
+    "errors": 0
   },
   "last_report_date": "2027-01-01",
-  "fp": "safari",
-  "fails": 2,
-  "warned": true,
-  "cooldown_until": 1798774171.4889362,
-  "last_ok": 1798765267.695147,
-  "shown": [
-    {
-      "id": "8432634254",
-      "t": 1798765304,
-      "title": "Перфоратор Воsch 2-26 в Екатеринбурге",
-      "price": 11000,
-      "url": "https://www.avito.ru/ekaterinburg/remont_i_stroitelstvo/perforator_vosch_2-26_8432634254",
-      "date": "",
-      "kind": "new",
-      "q": false,
-      "s": "Bosch GBH 2-26",
-      "fp": "saf"
-    }
-  ]
+  "fp": "firefox",
+  "fails": 1,
+  "cooldown_until": 1798779271.9449778
 }
