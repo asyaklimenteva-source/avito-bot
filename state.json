@@ -23,14 +23,14 @@
     "new": 0,
     "sent": 0,
     "deals": 0,
-    "blocked": 3,
+    "blocked": 8,
     "errors": 0,
     "switches": 1
   },
   "last_report_date": "2027-01-01",
   "fp": "edge",
-  "fails": 0,
+  "fails": 1,
   "warned": false,
-  "cooldown_until": 0,
+  "cooldown_until": 1798762702.2240603,
   "last_ok": 1798757914.9875996
 }
