@@ -13,24 +13,39 @@
       "8568525506": 4000,
       "8653162165": 4500,
       "2070386114": 459,
-      "8102798689": 4290
+      "8102798689": 4290,
+      "8432634254": 11000
     }
   },
   "queue": [],
   "stats": {
     "since": 1798757914.4978466,
-    "checked": 2,
-    "new": 0,
-    "sent": 0,
+    "checked": 4,
+    "new": 1,
+    "sent": 1,
     "deals": 0,
-    "blocked": 8,
+    "blocked": 11,
     "errors": 0,
-    "switches": 1
+    "switches": 2
   },
   "last_report_date": "2027-01-01",
-  "fp": "edge",
-  "fails": 1,
+  "fp": "safari",
+  "fails": 0,
   "warned": false,
-  "cooldown_until": 1798762702.2240603,
-  "last_ok": 1798757914.9875996
+  "cooldown_until": 0,
+  "last_ok": 1798765267.695147,
+  "shown": [
+    {
+      "id": "8432634254",
+      "t": 1798765304,
+      "title": "Перфоратор Воsch 2-26 в Екатеринбурге",
+      "price": 11000,
+      "url": "https://www.avito.ru/ekaterinburg/remont_i_stroitelstvo/perforator_vosch_2-26_8432634254",
+      "date": "",
+      "kind": "new",
+      "q": false,
+      "s": "Bosch GBH 2-26",
+      "fp": "saf"
+    }
+  ]
 }
